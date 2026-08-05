@@ -2,7 +2,7 @@
 
 
 
-A professional academic website showcasing research, publications, and achievements in V2X communication, automotive safety systems, and distributed real-time systems.
+A professional academic website showcasing research, publications, and achievements in areas such as Automation and Control Systems, Computer Architecture, Internet of Things, Embedded Systems, Vehicular communication (in-vehicle and V2X), Automotive safety and security, and Distributed real-time systems.
 
 
 
