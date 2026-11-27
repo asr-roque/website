@@ -1,24 +1,5 @@
-\# Alexandre dos Santos Roque - Personal Research Website
+# Alexandre dos Santos Roque
 
+Academic website and publication catalog covering embedded and real-time systems, V2X, automotive cybersecurity, IoT, and edge computing. Publication pages include research summaries and links to papers, datasets, and code where available.
 
-
-A professional academic website showcasing research, publications, and achievements in areas such as Automation and Control Systems, Computer Architecture, Internet of Things, Embedded Systems, Vehicular communication (in-vehicle and V2X), Automotive safety and security, and Distributed real-time systems.
-
-
-
-\## 🚀 Features
-
-
-
-\- Responsive Design
-
-\- Modern UI
-
-\- Performance Optimized
-
-\- Accessibility
-
-\- SEO Friendly
-
-
-\##  
+[Visit the website](https://asr-roque.github.io/website/)

@@ -252,18 +252,18 @@ a:hover {
 }
 .publication article {
   display: grid;
-  grid-template-columns: 125px 1fr auto;
+  grid-template-columns: 145px minmax(0, 1fr);
   gap: 0.35rem 1.5rem;
   padding: 1.55rem 0;
 }
-.publication h3 {
-  grid-column: 2/4;
+.publication h4 {
+  grid-column: 2;
   margin: 0;
   font-size: 1.1rem;
   line-height: 1.35;
 }
 .publication p {
-  grid-column: 2/4;
+  grid-column: 2;
   margin: 0.15rem 0;
   color: var(--muted);
 }
@@ -282,8 +282,8 @@ a:hover {
   width: max-content;
 }
 .tags {
-  grid-column: 3;
-  text-align: right;
+  grid-column: 2;
+  text-align: left;
 }
 .publication[hidden] {
   display: none;
@@ -375,7 +375,7 @@ footer a:hover {
     gap: 0.5rem;
   }
   .pub-meta,
-  .publication h3,
+  .publication h4,
   .publication p,
   .publication article > a,
   .tags {
@@ -391,4 +391,50 @@ footer a:hover {
   html {
     scroll-behavior: auto;
   }
+}
+
+.hero-without-photo {
+  grid-template-columns: 1fr;
+}
+.year-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  margin: 1rem 0;
+}
+.publication-year {
+  scroll-margin-top: 5rem;
+  margin: 2rem 0;
+}
+.publication h4 a {
+  color: var(--navy);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.paper {
+  max-width: 880px;
+  padding-block: clamp(2rem, 7vw, 5rem);
+}
+.paper h1 {
+  margin: 0 0 1rem;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.14;
+  overflow-wrap: anywhere;
+}
+.paper section {
+  border-top: 1px solid var(--line);
+  margin: 2rem 0;
+  padding-top: 1.35rem;
+}
+.paper section h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+}
+.paper section li p {
+  margin: 0.3rem 0 0.8rem;
+}
+
+.publication-tools[hidden] {
+  display: none;
 }

@@ -1,6 +1,11 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const tools = document.querySelector('.publication-tools');
   const search = document.querySelector('#publication-search');
-  const items = [...document.querySelectorAll('.publication')];
+  const groups = [...document.querySelectorAll('.publication-year')].map(section => ({
+    section,
+    items: [...section.querySelectorAll('.publication')],
+    link: document.querySelector(`.year-links a[href="#${section.id}"]`),
+  }));
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const count = document.querySelector('#publication-count');
   const empty = document.querySelector('#no-results');
@@ -10,11 +15,19 @@ document.addEventListener('DOMContentLoaded', () => {
   const update = () => {
     const query = normalize(search.value.trim());
     let visible = 0;
-    items.forEach(item => {
-      const typeMatches = activeType === 'all' || item.dataset.type === activeType;
-      const queryMatches = !query || normalize(item.textContent).includes(query);
-      item.hidden = !(typeMatches && queryMatches);
-      if (!item.hidden) visible += 1;
+    groups.forEach(({section, items, link}) => {
+      let matches = 0;
+      items.forEach(item => {
+        const category = item.dataset.type;
+        const typeMatches = activeType === 'all' || category === activeType ||
+          (activeType === 'other' && !['journal', 'conference'].includes(category));
+        const queryMatches = !query || normalize(item.textContent).includes(query);
+        item.hidden = !(typeMatches && queryMatches);
+        if (!item.hidden) matches += 1;
+      });
+      section.hidden = matches === 0;
+      link.hidden = section.hidden;
+      visible += matches;
     });
     count.textContent = `${visible} publication${visible === 1 ? '' : 's'} shown`;
     empty.hidden = visible !== 0;
@@ -23,9 +36,14 @@ document.addEventListener('DOMContentLoaded', () => {
   search.addEventListener('input', update);
   buttons.forEach(button => button.addEventListener('click', () => {
     activeType = button.dataset.filter;
-    buttons.forEach(candidate => candidate.classList.toggle('active', candidate === button));
+    buttons.forEach(candidate => {
+      const selected = candidate === button;
+      candidate.classList.toggle('active', selected);
+      candidate.setAttribute('aria-pressed', String(selected));
+    });
     update();
   }));
   document.querySelector('#year').textContent = new Date().getFullYear();
+  tools.hidden = false;
   update();
 });
