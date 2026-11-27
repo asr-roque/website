@@ -1,0 +1,227 @@
+[
+  {
+    "id": "rendel2025zerocan",
+    "title": "ZeroCAN: anomaly-based zero-day attack detection in vehicular CAN bus networks",
+    "authors": [
+      "Jonathan Rendel",
+      "William Balte",
+      "Harrison Kurunathan",
+      "Hazem Ismail Ali",
+      "Alexandre Dos Santos Roque",
+      "Wagner Ourique De Morais",
+      "Mahdi Fazeli"
+    ],
+    "type": "conference",
+    "venue": "2025 33rd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing (PDP)",
+    "year": "2025",
+    "language": "en",
+    "summary": "Evaluates anomaly-based detection for previously unseen attacks in vehicle CAN traffic. ZeroCAN frames unfamiliar traffic behavior as a detection problem for in-vehicle networks.",
+    "doi": "10.1109/PDP66500.2025.00025",
+    "pages": "121–128",
+    "tags": [
+      "CAN bus",
+      "Intrusion detection",
+      "Zero-day attacks"
+    ]
+  },
+  {
+    "id": "melo5245678standardized",
+    "title": "Standardized Process Development and Evaluation of Semi-Supervised Intrusion Detection Systems for In-Vehicular Controller Area Network Communication",
+    "authors": [
+      "Lucas Melo da Silva Alves",
+      "Alexandre Roque",
+      "Daniel Pohren",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "preprint",
+    "venue": "SSRN",
+    "year": "2025",
+    "language": "en",
+    "summary": "Proposes a standardized process for developing and evaluating semi-supervised intrusion detection for in-vehicle CAN. The preprint focuses on making evaluation of detection models more comparable and reproducible.",
+    "doi": "10.2139/ssrn.5245678"
+  },
+  {
+    "id": "da2025holistic",
+    "title": "A Holistic Communication Approach to Support UAVs and Ground Sensors in Precision Agriculture",
+    "authors": [
+      "Otávio A. R. da Cruz",
+      "Lucas U. Haack",
+      "Daniel H. Pohren",
+      "Alexandre S. Roque",
+      "Carlos E. Pereira",
+      "Edison P. de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 IEEE Latin Conference on IoT (LCIoT), Fortaleza, Brazil.",
+    "year": "2025",
+    "language": "en",
+    "summary": "Presents a communication approach that integrates UAVs and ground sensors in precision agriculture. It addresses the interaction between aerial and ground components within one monitoring system.",
+    "doi": "10.1109/LCIoT64881.2025.11118546",
+    "tags": [
+      "UAV",
+      "IoT",
+      "Precision agriculture"
+    ]
+  },
+  {
+    "id": "croall2025enhancing",
+    "title": "Enhancing Communication and Energy Efficiency in an IoT-Enabled Solar-Powered Vehicle",
+    "authors": [
+      "Ruben Croall",
+      "William Olsson",
+      "Daniel H. Pohren",
+      "Alexandre dos S. Roque",
+      "Edison P. de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 IEEE 34th International Symposium on Industrial Electronics (ISIE), Toronto, ON, Canada.",
+    "year": "2025",
+    "language": "en",
+    "summary": "Examines communication and energy efficiency in an IoT-enabled solar vehicle. The work connects on-board communication with the energy constraints of the vehicle platform.",
+    "doi": "10.1109/ISIE62713.2025.11124761",
+    "tags": [
+      "IoT",
+      "Solar vehicle",
+      "Energy efficiency"
+    ]
+  },
+  {
+    "id": "shrestha2025securing",
+    "title": "Securing Real-Time IoT Systems with Blockchain-Enabled Edge Computing and Anomaly Detection",
+    "authors": [
+      "Basudeo N. Shrestha",
+      "Gloria S. Francis",
+      "Daniel H. Pohren",
+      "Alexandre D. S. Roque",
+      "Edison P. de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 IEEE International Mediterranean Conference on Communications and Networking (MeditCom), Nice, France.",
+    "year": "2025",
+    "language": "en",
+    "summary": "Combines blockchain-enabled edge computing with anomaly detection for real-time IoT systems. The approach studies how security mechanisms can be placed within an edge architecture.",
+    "pages": "1–7",
+    "doi": "10.1109/MeditCom64437.2025.11104430"
+  },
+  {
+    "id": "mazaud2025blockchain",
+    "title": "A blockchain-based framework for secure IoT device communication",
+    "authors": [
+      "Thomas Mazaud",
+      "Martin d’Hérouville",
+      "Lucas Hauszler",
+      "Daniel Henrique Pohren",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 IEEE International Black Sea Conference on Communications and Networking (BlackSeaCom)",
+    "year": "2025",
+    "language": "en",
+    "summary": "Proposes a blockchain-based framework for secure communication among IoT devices. The work considers the use of shared trust infrastructure in device exchanges.",
+    "doi": "10.1109/BlackSeaCom65655.2025.11193938",
+    "pages": "1–4"
+  },
+  {
+    "id": "kedanjoth2025iot",
+    "title": "An IoT-based multimodal AI system for emotional and behavioral analysis",
+    "authors": [
+      "Chinnu Sasidharan Thazhe Kedanjoth",
+      "Mebin Thomas",
+      "Daniel Henrique Pohren",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 12th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2025",
+    "language": "en",
+    "summary": "Describes an IoT system that combines multiple data modalities for emotional and behavioral analysis. The study links sensing and AI-based interpretation in a single system.",
+    "doi": "10.1109/FiCloud66139.2025.00029",
+    "pages": "151–158"
+  },
+  {
+    "id": "pocker2025mindsync",
+    "title": "MindSync: An AI-Driven System for Tailored Mental Health Assistance supported by IoT",
+    "authors": [
+      "Fasna Nadeera Irumpidamkandiyil Pocker",
+      "Farsana Ansari",
+      "Daniel Henrique Pohren",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2025 12th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2025",
+    "language": "en",
+    "summary": "Introduces MindSync, an IoT-supported AI system for tailoring mental-health assistance. The contribution concerns the design of a system to collect information and adapt support.",
+    "doi": "10.1109/FiCloud66139.2025.00039",
+    "pages": "232–239",
+    "tags": [
+      "IoT",
+      "AI",
+      "Healthcare"
+    ]
+  },
+  {
+    "id": "monteiro2025preprocessed",
+    "title": "A preprocessed and labeled image dataset of building facades for UAV-Based maintenance applications",
+    "authors": [
+      "Monielly Gomes Monteiro",
+      "Alexandre dos S Roque",
+      "Daniel H Pohren",
+      "Edison P de Freitas"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2025",
+    "language": "en",
+    "summary": "Presents a curated collection of images of contemporary building facades for UAV-assisted maintenance. The images are preprocessed and manually annotated to support classification with deep learning.",
+    "doi": "10.1016/j.ifacol.2025.12.099",
+    "pages": "178–183",
+    "volume": "59",
+    "issue": "27"
+  },
+  {
+    "id": "da2025llm",
+    "title": "An LLM-Based Virtual Assistant for Tele-operation of Industrial Electrical Systems",
+    "authors": [
+      "Ary H da Luz Sanchez",
+      "Iuri C Figueiró",
+      "Daniel H Pohren",
+      "Edison P de Freitas",
+      "Alexandre dos S Roque"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2025",
+    "language": "en",
+    "summary": "Presents an assistant based on a large language model for tele-operation of industrial electrical systems. The work explores natural-language interaction in an industrial remote operation setting.",
+    "doi": "10.1016/j.ifacol.2025.12.100",
+    "pages": "184–189",
+    "volume": "59",
+    "issue": "27",
+    "tags": [
+      "LLM",
+      "Tele-operation",
+      "Industrial systems"
+    ]
+  },
+  {
+    "id": "dos2025arquitetura",
+    "title": "Arquitetura de hardware e software para a aquisição e gestão integrada de dados de usinas solares",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Iuri Castro Figueiró",
+      "Gabriel Taborda Farias",
+      "Rômulo Madrid de Mello",
+      "Antônio Vanderlei dos Santos"
+    ],
+    "type": "chapter",
+    "venue": "Atena Editora",
+    "year": "2025",
+    "language": "pt",
+    "summary": "Describes a hardware and software architecture for acquiring and managing data from solar power plants. The architecture brings data collection and integrated information management into the same design.",
+    "doi": "10.22533/at.ed.5832531033"
+  }
+]

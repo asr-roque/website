@@ -1,0 +1,63 @@
+[
+  {
+    "id": "dos2015eeg",
+    "title": "EEG wave analysis and its application in assistive technologies context for environment control",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Cristina Paludo Santos",
+      "Matheus Hentges Ferreira"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 14th Brazilian Symposium on Human Factors in Computing Systems",
+    "year": "2015",
+    "language": "en",
+    "summary": "Examines how electroencephalographic (EEG) signals can be used as inputs for assistive environmental control. The work connects brain-signal analysis to the accessibility problem of interacting with devices in the user's surroundings.",
+    "doi": "10.1145/3148456.3148461",
+    "pages": "1–10"
+  },
+  {
+    "id": "wohfahrt2015indoor",
+    "title": "Indoor navigation based on RFID tags: orientation possibilities for visually impaired",
+    "authors": [
+      "Eduardo Adams Wohfahrt",
+      "Alexandre dos Santos Roque",
+      "Cristina Paludo Santos"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 14th Brazilian Symposium on Human Factors in Computing Systems",
+    "year": "2015",
+    "language": "en",
+    "summary": "Explores RFID tags as location references for indoor orientation for people with visual impairments. The approach uses tagged points in a building to support navigation.",
+    "doi": "10.1145/3148456.3148504",
+    "pages": "1–4"
+  },
+  {
+    "id": "dosmetodo",
+    "title": "Método de Controle para Análise de Ondas EEG aplicado ao Controle de Ambiente",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Cristina Paludo Santos",
+      "Matheus Hentges Ferreira"
+    ],
+    "type": "other",
+    "venue": "",
+    "year": "2015",
+    "language": "pt",
+    "summary": "Presents a control method based on EEG analysis for environmental interaction. The work relates signal interpretation to the generation of device-control inputs.",
+    "doi": "10.21528/CBIC2015-011"
+  },
+  {
+    "id": "wohfart2015navegaccao",
+    "title": "Navegação Indoor baseada em Etiquetas RFID: Possibilidades de Orientação para Deficientes Visuais",
+    "authors": [
+      "Eduardo A Wohfart",
+      "Alexandre S Roque",
+      "Cristina P Santos"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 14th Brazilian Symposium on Human Factors in Computing Systems",
+    "year": "2015",
+    "language": "pt",
+    "summary": "Explores indoor orientation for people with visual impairments using RFID tags as reference points. The work focuses on navigation support in enclosed spaces."
+  }
+]

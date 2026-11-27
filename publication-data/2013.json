@@ -1,0 +1,86 @@
+[
+  {
+    "id": "roque2013tecnicas",
+    "title": "Técnicas de gameficação em AVAs: um estudo de caso no ambiente virtual de aprendizagem Moodle",
+    "authors": [
+      "Alexandre S Roque",
+      "Eno R Geiss",
+      "Cristina P Santos",
+      "Denilson R da Silva"
+    ],
+    "type": "journal",
+    "venue": "Anais do Encontro Anual de Tecnologia da Informação",
+    "year": "2013",
+    "language": "pt",
+    "summary": "Examines the application of gamification techniques in Moodle through a case study. It connects game design elements to activities in a virtual learning environment.",
+    "url": "https://anais.eati.info/eati/article/view/392/409",
+    "pages": "53–53",
+    "volume": "3",
+    "issue": "1"
+  },
+  {
+    "id": "de2013proposta",
+    "title": "Proposta de uma técnica de controle para o Monitoramento Remoto de Sinais vitais em sistemas embarcados",
+    "authors": [
+      "Poliana Francibele de Oliveira Pereira",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "journal",
+    "venue": "Anais do Encontro Anual de Tecnologia da Informação",
+    "year": "2013",
+    "language": "pt",
+    "summary": "Proposes an embedded control technique for remote monitoring of vital signs. It addresses the control role of the embedded device within the monitoring system.",
+    "pages": "317–317",
+    "volume": "3",
+    "issue": "1"
+  },
+  {
+    "id": "roque2013gamelearning",
+    "title": "GameLearning e suas Contribuições ao Ambiente Virtual de Aprendizagem Moodle",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Cristina Paludo SANTOS",
+      "Eno Geiss"
+    ],
+    "type": "conference",
+    "venue": "XVIII Conferência Internacional sobre Informática na Educação--TISE",
+    "year": "2013",
+    "language": "pt",
+    "summary": "Discusses how game-based learning can be incorporated into Moodle. The work examines the contribution of game elements to a virtual learning environment."
+  },
+  {
+    "id": "santosconversor",
+    "title": "Conversor Braile: Um Aporte ao Processo de Alfabetização de Pessoas com Deficiência Visual",
+    "authors": [
+      "Cristina Paludo Santos",
+      "Alexandre dos Santos Roque",
+      "Cristiane Ellwanger",
+      "Gustavo Teixeira",
+      "Emanuel Zago"
+    ],
+    "type": "journal",
+    "venue": "",
+    "year": "2013",
+    "language": "pt",
+    "summary": "Describes a Braille converter in the context of literacy for people with visual impairments. The work presents tactile reading as the interaction modality for the assistive device.",
+    "doi": "10.5447/ch.2013.v10.nesp.000565"
+  },
+  {
+    "id": "roque2013ad3w",
+    "title": "AD3W: Um simulador educacional para análise de dependências de dados em nível de instrução",
+    "authors": [
+      "Alexandre S Roque",
+      "Guilherme Schievelbein",
+      "Maikel Losekann",
+      "Denilson Rodrigues da Silva"
+    ],
+    "type": "journal",
+    "venue": "International Journal of Computer Architecture Education",
+    "year": "2013",
+    "language": "pt",
+    "summary": "Introduces AD3W, an educational simulator for examining instruction-level data dependencies. It gives learners a way to inspect how dependencies arise across instructions.",
+    "pages": "41–44",
+    "volume": "2",
+    "issue": "1"
+  }
+]

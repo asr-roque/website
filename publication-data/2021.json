@@ -1,0 +1,26 @@
+[
+  {
+    "id": "roque2021fault",
+    "title": "A fault modeling based runtime diagnostic mechanism for vehicular distributed control systems",
+    "authors": [
+      "Alexandre Dos Santos Roque",
+      "Nasser Jazdi",
+      "Edison Pignaton De Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "journal",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "year": "2021",
+    "language": "en",
+    "summary": "Presents a runtime diagnostic mechanism that uses fault models to interpret observations from distributed vehicular controllers. The work links modeled fault behavior with on-board diagnosis during operation.",
+    "doi": "10.1109/TITS.2021.3067552",
+    "pages": "7220–7232",
+    "volume": "23",
+    "issue": "7",
+    "tags": [
+      "Fault modeling",
+      "Runtime diagnosis",
+      "Vehicular systems"
+    ]
+  }
+]

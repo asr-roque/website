@@ -1,0 +1,85 @@
+[
+  {
+    "id": "teixeira2018educational",
+    "title": "Educational robotics insertion in high schools to promote environmental awareness about E-Waste",
+    "authors": [
+      "Gustavo Teixeira",
+      "Lucas Bremm",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "2018 Latin American Robotic Symposium, 2018 Brazilian Symposium on Robotics (SBR) and 2018 Workshop on Robotics in Education (WRE)",
+    "year": "2018",
+    "language": "en",
+    "summary": "Uses educational robotics in high schools to raise awareness of electronic waste. The initiative connects practical robotics work with discussion of the environmental consequences of discarded electronics.",
+    "doi": "10.1109/lars/sbr/wre.2018.00107",
+    "pages": "591–597"
+  },
+  {
+    "id": "roque2018requirements",
+    "title": "Requirements specification and evaluation for transient faults in communication protocols based on RT-FRIDA framework",
+    "authors": [
+      "Alexandre S Roque",
+      "Gerson L Nunes",
+      "Edison P Freitas",
+      "Carlos E Pereira"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2018",
+    "language": "en",
+    "summary": "Uses RT-FRIDA to specify and evaluate communication requirements under transient faults. The approach makes fault effects part of requirements assessment for communication protocols.",
+    "doi": "10.1016/j.ifacol.2018.06.240",
+    "pages": "76–81",
+    "volume": "51",
+    "issue": "10",
+    "tags": [
+      "RT-FRIDA",
+      "Transient faults",
+      "Requirements"
+    ]
+  },
+  {
+    "id": "nunes2018downlink",
+    "title": "Downlink cyclic resources scheduling algorithm for industrial wireless M2M communication",
+    "authors": [
+      "Gerson L Nunes",
+      "Alexandre S Roque",
+      "Sandro R Araújo",
+      "Carlos E Pereira"
+    ],
+    "type": "journal",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2018",
+    "language": "en",
+    "summary": "Presents cyclic scheduling of downlink resources in industrial wireless machine-to-machine communication. It addresses recurring allocation of shared communication resources.",
+    "doi": "10.1016/j.ifacol.2018.06.254",
+    "pages": "157–162",
+    "volume": "51",
+    "issue": "10"
+  },
+  {
+    "id": "gerson2018cyclic",
+    "title": "Cyclic resources scheduling algorithm for industrial M2M wireless communication systems",
+    "authors": [
+      "Nunes L Gerson",
+      "Schroeder N Greyce",
+      "Roque S Alexandre",
+      "Pereira E Carlos"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2018",
+    "language": "en",
+    "summary": "Presents a cyclic resource scheduling algorithm for industrial wireless machine-to-machine systems. The scheduling approach addresses how recurring communication demands share network resources.",
+    "doi": "10.1016/j.ifacol.2018.08.461",
+    "pages": "1083–1088",
+    "volume": "51",
+    "issue": "11",
+    "tags": [
+      "Scheduling",
+      "M2M",
+      "Industrial communication"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "biegelmeyer2024experimental",
+    "title": "An experimental study on BLE 5 mesh applied to public transportation",
+    "authors": [
+      "Anderson Biegelmeyer",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "journal",
+    "venue": "ACM Transactions on Sensor Networks",
+    "year": "2024",
+    "language": "en",
+    "summary": "Experimentally examines Bluetooth Low Energy 5 Mesh for public transport. The study evaluates the technology in the context of a wireless network serving a transport application.",
+    "doi": "10.1145/3647641",
+    "pages": "1–27",
+    "volume": "20",
+    "issue": "3",
+    "tags": [
+      "BLE 5 Mesh",
+      "Public transportation",
+      "Wireless sensor networks"
+    ]
+  },
+  {
+    "id": "farina2024hardware",
+    "title": "Hardware-independent embedded firmware architecture framework",
+    "authors": [
+      "Mauricio DO Farina",
+      "Daniel H Pohren",
+      "Alexandre dos S Roque",
+      "Antonio Silva",
+      "Joao Paulo J da Costa",
+      "Lisandra Manzoni Fontoura",
+      "Julio CS dos Anjos",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "journal",
+    "venue": "Journal of Internet Services and Applications",
+    "year": "2024",
+    "language": "en",
+    "summary": "Presents an embedded firmware architecture that isolates hardware-specific dependencies from application logic. The separation supports reuse when migrating firmware between embedded platforms.",
+    "doi": "10.5753/jisa.2024.3634",
+    "pdf": "https://journals-sol.sbc.org.br/index.php/jisa/article/download/3634/2602",
+    "pages": "14–24",
+    "volume": "15",
+    "issue": "1",
+    "tags": [
+      "Firmware architecture",
+      "Embedded systems",
+      "Portability"
+    ]
+  },
+  {
+    "id": "lopes2024prediction",
+    "title": "Prediction of Sugarcane Yield Production by Sensor Fusion Applying Machine Learning Methods",
+    "authors": [
+      "Matheus Lopes da Silva",
+      "Lucas Melo da Silva Alves",
+      "Alexandre Roque",
+      "Daniel Pohren",
+      "Antonio Santos Da Silva",
+      "Edison Pignaton de Freitas",
+      "Alexandre Balbinot"
+    ],
+    "type": "preprint",
+    "venue": "SSRN",
+    "year": "2024",
+    "language": "en",
+    "summary": "Investigates sugarcane yield prediction using machine learning and information from multiple sensors. The work examines how sensor fusion can support agricultural production estimates.",
+    "doi": "10.2139/ssrn.4819150"
+  },
+  {
+    "id": "pohren2024modeling",
+    "title": "A modeling approach of EFT faults on in-vehicle communication protocols supported by FTA analysis",
+    "authors": [
+      "Daniel H Pohren",
+      "Alexandre dos S Roque",
+      "Edison P de Freitas",
+      "Carlos E Pereira"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2024",
+    "language": "en",
+    "summary": "Uses fault tree analysis to model electrical fast transient effects on in-vehicle communication protocols. The model organizes relationships between disturbances and communication failures.",
+    "doi": "10.1016/j.ifacol.2024.07.281",
+    "pages": "580–585",
+    "volume": "58",
+    "issue": "4",
+    "tags": [
+      "EFT faults",
+      "FTA",
+      "In-vehicle networks"
+    ]
+  },
+  {
+    "id": "castro2024embedded",
+    "title": "Embedded System for Recording and Controlling Hand Hygiene in Healthcare Environments",
+    "authors": [
+      "Rafael Z Castro",
+      "Alexandre S Roque"
+    ],
+    "type": "conference",
+    "venue": "XXV Congresso Brasileiro de Automática - CBA.",
+    "year": "2024",
+    "language": "en",
+    "summary": "Describes an embedded system for recording and controlling hand hygiene in healthcare settings. The work focuses on monitoring and recording hygiene events.",
+    "doi": "10.20906/CBA2024/4228",
+    "tags": [
+      "Embedded systems",
+      "Healthcare",
+      "Monitoring"
+    ]
+  },
+  {
+    "id": "pohren2024hil",
+    "title": "A HIL test approach for data generation on CAN communication under disturbance injections",
+    "authors": [
+      "Daniel Henrique Pohren",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "journal",
+    "venue": "IEEE Transactions on Industrial Informatics",
+    "year": "2024",
+    "language": "en",
+    "summary": "Uses hardware-in-the-loop testing to generate CAN communication data under disturbances. The approach provides a controlled setting for observing communication behavior and collecting traces.",
+    "doi": "10.1109/TII.2024.3514189",
+    "pages": "2729–2737",
+    "volume": "21",
+    "issue": "3",
+    "tags": [
+      "CAN",
+      "HIL",
+      "Fault injection"
+    ]
+  },
+  {
+    "id": "roque2024can",
+    "title": "CAN-Modes: In-vehicle datasets generation and analysis in different driving situations",
+    "authors": [
+      "Alexandre Dos Santos Roque",
+      "Lucas Melo Da Silva Alves",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2024 Workshop on Communication Networks and Power Systems (WCNPS)",
+    "year": "2024",
+    "language": "en",
+    "summary": "Introduces CAN-Modes, a collection of raw CAN traffic and OBD readings gathered from real cars under different driving conditions. The paper describes acquisition and labeling across vehicle brands and driving scenarios for reuse in automotive network research.",
+    "doi": "10.1109/WCNPS65035.2024.10814379",
+    "pages": "1–7",
+    "tags": [
+      "CAN bus",
+      "Dataset",
+      "Driving modes",
+      "IDS"
+    ],
+    "resources": [
+      {
+        "kind": "Dataset",
+        "label": "CAN-Modes datasets on GitHub",
+        "url": "https://github.com/asr-roque/canmodes-datasets",
+        "description": "Raw CAN and OBD logs from highway, urban traffic and parking scenarios."
+      },
+      {
+        "kind": "Dataset",
+        "label": "CAN-Modes dataset record (IEEE DataPort)",
+        "url": "https://doi.org/10.21227/j1ts-bm15",
+        "description": "Citable dataset record with its own DOI."
+      },
+      {
+        "kind": "Code",
+        "label": "MCP2515 data-logging code on GitHub",
+        "url": "https://github.com/asr-roque/canmodes-datasets/tree/HEAD/DataLogging%20with%20MCP2515",
+        "description": "Logging code in the dataset repository."
+      }
+    ]
+  }
+]

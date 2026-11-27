@@ -1,0 +1,41 @@
+[
+  {
+    "id": "roque2022analysis",
+    "title": "An analysis of machine learning algorithms in rotating machines maintenance",
+    "authors": [
+      "Alexandre S Roque",
+      "Vinicius W Krebs",
+      "Iuri Castro Figueiro",
+      "Nasser Jazdi"
+    ],
+    "type": "conference",
+    "venue": "IFAC-PapersOnLine",
+    "year": "2022",
+    "language": "en",
+    "summary": "Compares machine-learning methods for predictive maintenance of rotating machinery. The comparison examines how model choice affects the analysis of machine condition.",
+    "doi": "10.1016/j.ifacol.2022.04.202",
+    "pages": "252–257",
+    "volume": "55",
+    "issue": "2",
+    "tags": [
+      "Machine learning",
+      "Predictive maintenance",
+      "Rotating machines"
+    ]
+  },
+  {
+    "id": "kraemer2022integration",
+    "title": "Integration of Alexa and NodeMCU Platforms Through a Control Algorithm for Non-Smart Devices Applied in Home Automation",
+    "authors": [
+      "Daniel Tiago Kraemer",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "chapter",
+    "venue": "Collection: applied computer engineering 3",
+    "year": "2022",
+    "language": "en",
+    "summary": "Integrates Alexa and NodeMCU to control devices that lack native smart-home connectivity. The chapter describes the control algorithm that bridges voice commands and device actuation.",
+    "pages": "22",
+    "volume": "3"
+  }
+]

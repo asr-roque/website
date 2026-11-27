@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dossistemas",
+    "title": "Sistemas de controle para equipamentos automáticos programáveis: características fundamentais para compor uma metodologia de controle flexível",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Alexandre Dias da Silva"
+    ],
+    "type": "other",
+    "venue": "",
+    "year": "2010",
+    "language": "pt",
+    "summary": "Identifies control-system characteristics for a flexible design methodology for programmable automatic equipment. The scope covers control choices that arise when configuring equipment for different tasks."
+  },
+  {
+    "id": "dos2010proposiccao",
+    "title": "Proposição de um modelo dinâmico de gestão de segurança da informação para ambientes industriais",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Raul Ceretta Nunes",
+      "Alexandre Dias da Silva"
+    ],
+    "type": "journal",
+    "venue": "Revista Eletrônica de Sistemas de Informação",
+    "year": "2010",
+    "language": "pt",
+    "summary": "Proposes a dynamic information security management model for industrial environments. The work treats security management as a process that must adapt to changes in the operating context.",
+    "doi": "10.5329/RESI.2010.0902007",
+    "volume": "9",
+    "issue": "2"
+  },
+  {
+    "id": "roque2010metodologia",
+    "title": "Metodologia de controle para equipamentos automáticos programáveis acionados por motores de passo",
+    "authors": [
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "other",
+    "venue": "",
+    "year": "2010",
+    "language": "pt",
+    "summary": "Describes a control methodology for programmable automatic equipment driven by stepper motors. The work focuses on the design of control for equipment with discrete motor motion."
+  }
+]

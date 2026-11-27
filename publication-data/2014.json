@@ -1,0 +1,33 @@
+[
+  {
+    "id": "ferreira2014analise",
+    "title": "Análise de ondas eletroencefalográficas aplicada a Tecnologias Assistivas de Controle de Ambiente",
+    "authors": [
+      "Matheus Hentges Ferreira",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "journal",
+    "venue": "Anais do Encontro Anual de Tecnologia da Informação",
+    "year": "2014",
+    "language": "pt",
+    "summary": "Studies EEG signals for assistive environmental control. It examines the use of brainwave analysis as an input to interaction with surrounding devices.",
+    "pages": "385–385",
+    "volume": "4",
+    "issue": "1"
+  },
+  {
+    "id": "de2014tecnica",
+    "title": "Técnica de Controle para Sistemas Embarcados aplicado no Monitoramento Remoto de Sinais vitais",
+    "authors": [
+      "Poliana Francibele de Oliveira Pereira",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "journal",
+    "venue": "Anais do Computer on the Beach",
+    "year": "2014",
+    "language": "pt",
+    "summary": "Applies an embedded control technique to remote vital-sign monitoring. The work focuses on the role of embedded processing and control in the monitoring arrangement.",
+    "doi": "10.14210/cotb.v0n0.pp.388-390",
+    "pages": "388–390"
+  }
+]

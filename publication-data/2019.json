@@ -1,0 +1,71 @@
+[
+  {
+    "id": "santos2019tecendo",
+    "title": "Tecendo espaços e experiências no campo da robótica educacional para fomentar o interesse de meninas pela área de computaçao",
+    "authors": [
+      "Cristina Paludo Santos",
+      "Denilson da Silva",
+      "Alexandre Roque",
+      "Juliana Weinert de Lima",
+      "Marina de Souza Dal Ben"
+    ],
+    "type": "conference",
+    "venue": "Anais do Workshop de Informática na Escola",
+    "year": "2019",
+    "language": "pt",
+    "summary": "Describes educational robotics activities designed to foster girls' interest in computing. The study relates learning spaces and hands-on experiences to participation in computing.",
+    "doi": "10.5753/cbie.wie.2019.9",
+    "pages": "09–18",
+    "volume": "25",
+    "issue": "1"
+  },
+  {
+    "id": "roque2019approach",
+    "title": "An approach to address safety as non-functional requirements in distributed vehicular control systems",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Daniel Pohren",
+      "Edison Pignaton Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "journal",
+    "venue": "Journal of Control, Automation and Electrical Systems",
+    "year": "2019",
+    "language": "en",
+    "summary": "Treats safety as a non-functional requirement in the design of distributed vehicular control systems. The approach connects safety concerns with engineering decisions for distributed control.",
+    "doi": "10.1007/s40313-019-00483-w",
+    "pages": "700–715",
+    "volume": "30",
+    "issue": "5",
+    "tags": [
+      "Safety requirements",
+      "Vehicular control",
+      "Distributed systems"
+    ]
+  },
+  {
+    "id": "pohren2019analysis",
+    "title": "An analysis of the impact of transient faults on the performance of the CAN-FD protocol",
+    "authors": [
+      "Daniel Henrique Pohren",
+      "Alexandre dos Santos Roque",
+      "Tiago Antônio Ingracio Kranz",
+      "Edison Pignaton de Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "journal",
+    "venue": "IEEE Transactions on Industrial Electronics",
+    "year": "2019",
+    "language": "en",
+    "summary": "Investigates the effect of transient faults on CAN-FD performance. The study examines communication behavior under disturbances relevant to automotive networks.",
+    "doi": "10.1109/TIE.2019.2901639",
+    "pages": "2440–2449",
+    "volume": "67",
+    "issue": "3",
+    "tags": [
+      "CAN-FD",
+      "Transient faults",
+      "Performance"
+    ]
+  }
+]

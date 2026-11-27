@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dos2020impact",
+    "title": "Impact analysis of electrical fast transients on FlexRay in-vehicle networks",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Daniel H Pohren",
+      "Renato Ventura Bayan Henriques",
+      "Edison Pignaton de Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "journal",
+    "venue": "IEEE Transactions on Electromagnetic Compatibility",
+    "year": "2020",
+    "language": "en",
+    "summary": "Investigates how electrical fast transients affect FlexRay communication in vehicles. The study relates disturbance exposure to communication behavior in an automotive network.",
+    "doi": "10.1109/TEMC.2020.2990156",
+    "pages": "294–303",
+    "volume": "63",
+    "issue": "1",
+    "tags": [
+      "FlexRay",
+      "EFT",
+      "Electromagnetic compatibility"
+    ]
+  },
+  {
+    "id": "roque2020metodologia",
+    "title": "Metodologia para teste e análise de degradação de desempenho em protocolos de comunicação intra-veiculares",
+    "authors": [
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "thesis",
+    "venue": "",
+    "year": "2020",
+    "language": "pt",
+    "summary": "Describes a methodology for testing and analyzing performance degradation in in-vehicle communication protocols. It frames degraded performance as a condition to be measured during network evaluation."
+  },
+  {
+    "id": "roque2020performance",
+    "title": "Performance analysis of in-vehicle distributed control systems applying a real-time jitter monitor",
+    "authors": [
+      "Alexandre S Roque",
+      "Nasser Jazdi",
+      "Edisons P Freitas",
+      "Carlos E Pereira"
+    ],
+    "type": "conference",
+    "venue": "2020 IEEE 18th International Conference on Industrial Informatics (INDIN)",
+    "year": "2020",
+    "language": "en",
+    "summary": "Applies real-time jitter monitoring to the performance analysis of distributed in-vehicle controllers. It uses timing variation to characterize behavior during system operation.",
+    "doi": "10.1109/INDIN45582.2020.9442081",
+    "pages": "663–668",
+    "volume": "1",
+    "tags": [
+      "Real-time systems",
+      "Jitter",
+      "Vehicular control"
+    ]
+  }
+]

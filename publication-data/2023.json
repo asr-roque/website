@@ -1,0 +1,23 @@
+[
+  {
+    "id": "de2023armazenamento",
+    "title": "Armazenamento Controlado de Energia para Redução de Impactos da Geração Fotovoltaica em Redes de Baixa Tensão",
+    "authors": [
+      "Gabriel Guirao De Oliveira",
+      "Caroline Beatriz Fucks Darui",
+      "Matheus Souza Da Cruz",
+      "Iuri Castro Figueiró",
+      "Alexandre Dos Santos Roque",
+      "Romulo Madrid De Mello",
+      "Matheus Fanfa Da Veiga",
+      "Antônio Vanderlei Dos Santos"
+    ],
+    "type": "conference",
+    "venue": "2023 XV Brazilian Conference on Quality of Power (CBQEE)",
+    "year": "2023",
+    "language": "pt",
+    "summary": "Examines controlled energy storage as a means of reducing the impact of photovoltaic generation on low-voltage distribution networks. It links storage operation to conditions on the distribution network.",
+    "url": "https://proceedings.science/cbqee/cbqee-2023/trabalhos/armazenamento-controlado-de-energia-para-reducao-de-impactos-da-geracao-fotovolt?lang=pt-br",
+    "pages": "1–6"
+  }
+]

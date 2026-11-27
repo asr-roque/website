@@ -1,0 +1,106 @@
+[
+  {
+    "id": "steinmetz2017ontology",
+    "title": "Ontology-driven IoT code generation for FIWARE",
+    "authors": [
+      "Charles Steinmetz",
+      "Greyce Schroeder",
+      "Alexandre dos Santos Roque",
+      "Carlos Eduardo Pereira",
+      "Carolin Wagner",
+      "Philipp Saalmann",
+      "Bernd Hellingrath"
+    ],
+    "type": "conference",
+    "venue": "2017 IEEE 15th International Conference on Industrial Informatics (INDIN)",
+    "year": "2017",
+    "language": "en",
+    "summary": "Uses an ontology to drive code generation for the FIWARE IoT platform. The approach links a semantic description of the system to implementation artifacts for IoT integration.",
+    "doi": "10.1109/INDIN.2017.8104743",
+    "pages": "38–43",
+    "tags": [
+      "FIWARE",
+      "IoT",
+      "Code generation",
+      "Ontology"
+    ]
+  },
+  {
+    "id": "teixeira2017conscientizaccao",
+    "title": "Conscientização ambiental acerca do impacto dos resíduos do lixo eletrônico, aliado ao ensino de robótica e da prototipação 3D",
+    "authors": [
+      "Gustavo TEIXEIRA",
+      "Alexandre dos Santos ROQUE"
+    ],
+    "type": "journal",
+    "venue": "Vivências, Erechim",
+    "year": "2017",
+    "language": "pt",
+    "summary": "Combines robotics education and 3D prototyping with environmental education about electronic waste. The activities place the consequences of discarded electronics in a practical learning context.",
+    "pages": "119–133",
+    "volume": "13",
+    "issue": "24"
+  },
+  {
+    "id": "dos2017modeling",
+    "title": "Modeling faults in communication protocols based on an aspect-oriented method",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Charles Steinmetz",
+      "Edison Pignaton Freitas",
+      "Carlos Eduardo Pereira"
+    ],
+    "type": "conference",
+    "venue": "2017 IEEE 15th International Conference on Industrial Informatics (INDIN)",
+    "year": "2017",
+    "language": "en",
+    "summary": "Models communication protocol faults using aspect-oriented methods. The approach represents fault behavior separately so it can be considered during protocol analysis.",
+    "doi": "10.1109/INDIN.2017.8104863",
+    "pages": "732–737",
+    "tags": [
+      "Fault modeling",
+      "Aspect-oriented modeling",
+      "Protocols"
+    ]
+  },
+  {
+    "id": "roque2017eft",
+    "title": "EFT fault impact analysis on performance of critical tasks in intravehicular networks",
+    "authors": [
+      "Alexandre S Roque",
+      "Daniel Pohren",
+      "Thiago J Michelin",
+      "Carlos Eduardo Pereira",
+      "Edison Pignation Freitas"
+    ],
+    "type": "journal",
+    "venue": "IEEE Transactions on Electromagnetic Compatibility",
+    "year": "2017",
+    "language": "en",
+    "summary": "Analyzes how electrical fast transients on an in-vehicle network affect the execution of critical tasks. It connects communication-level disturbances to system-level timing and performance.",
+    "doi": "10.1109/TEMC.2017.2686343",
+    "pages": "1415–1423",
+    "volume": "59",
+    "issue": "5",
+    "tags": [
+      "EFT",
+      "Critical tasks",
+      "In-vehicle networks"
+    ]
+  },
+  {
+    "id": "roque2017mobilidade",
+    "title": "Mobilidade de pessoas com deficiência visual em ambientes indoor apoiada por dispositivos móveis e sistemas RFID",
+    "authors": [
+      "Alexandre dos Santos ROQUE",
+      "et al."
+    ],
+    "type": "conference",
+    "venue": "USIHC-CONGRESSO INTERNACIONAL DE ERGONOMIA E USABILIDADE DE INTERFACES HUMANO COMPUTADOR",
+    "year": "2017",
+    "language": "pt",
+    "summary": "Combines mobile devices and RFID infrastructure to support indoor mobility for people with visual impairments. The work examines how local tags and portable interfaces can assist orientation.",
+    "doi": "10.5151/16ergodesign-0119",
+    "volume": "16"
+  }
+]
