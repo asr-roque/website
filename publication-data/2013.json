@@ -17,7 +17,7 @@
     "pages": "53–53",
     "volume": "3",
     "issue": "1",
-    "pdf": "https://anais.eati.info/eati/article/download/392/409"
+    "pdf": "https://anais.eati.info/index.php/eati/article/view/392/409"
   },
   {
     "id": "de2013proposta",
@@ -61,12 +61,12 @@
       "Gustavo Teixeira",
       "Emanuel Zago"
     ],
-    "type": "journal",
-    "venue": "",
+    "type": "conference",
+    "venue": "Seminário Nacional de Inclusão Digital (SENID), Universidade de Passo Fundo (UPF)",
     "year": "2013",
     "language": "pt",
     "summary": "Describes a Braille converter in the context of literacy for people with visual impairments. The work presents tactile reading as the interaction modality for the assistive device.",
-    "doi": "10.5447/ch.2013.v10.nesp.000565"
+    "pdf": "https://senid.upf.br/2016/images/pdf/151429.pdf"
   },
   {
     "id": "roque2013ad3w",
