@@ -1,0 +1,433 @@
+[
+  {
+    "id": "dos2026inmoov",
+    "title": "InMoov-URI: Servomotors Control Dynamics When Performing Synchronous Movements in a Humanoid Robot",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Bruno Kuhn Fernandes"
+    ],
+    "type": "journal",
+    "venue": "Vivências",
+    "year": "2026",
+    "language": "en",
+    "summary": "Examines servomotor control during synchronized movements in the InMoov-URI humanoid. The study focuses on coordinating multiple actuators during robot motion.",
+    "doi": "10.31512/vivencias.v22i45.1635",
+    "pages": "469–491",
+    "volume": "22",
+    "issue": "45",
+    "tags": [
+      "Robotics",
+      "Servo control",
+      "Embedded systems"
+    ]
+  },
+  {
+    "id": "de2026computer",
+    "title": "Computer Vision Integration for Automated Piece Positioning in an Industry 4.0 Setup",
+    "authors": [
+      "Augusto de Souza",
+      "Alexandre dos Santos Roque",
+      "Carlos Eduardo Pereira",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "7th Workshop on Next Generation Real-Time Embedded Systems (NG-RES 2026)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Integrates computer vision into an Industry 4.0 setup for automatic part positioning. The contribution connects visual measurements with a physical positioning task.",
+    "doi": "10.4230/OASIcs.NG-RES.2026.1",
+    "pdf": "https://drops.dagstuhl.de/storage/01oasics/oasics-vol140-ng-res2026/OASIcs.NG-RES.2026.1/OASIcs.NG-RES.2026.1.pdf",
+    "volume": "140",
+    "tags": [
+      "Computer vision",
+      "Industry 4.0",
+      "Real-time systems"
+    ]
+  },
+  {
+    "id": "dalmas2026comparative",
+    "title": "Comparative Analysis on Energy Consumption of the CoAP, HTTP, and MQTT Protocols for Resource-Constrained IoT Applications",
+    "authors": [
+      "Samuel Henrique Dalmas",
+      "Alan Nunes Bonatto",
+      "Alexandre Dos Santos Roque",
+      "Daniel Henrique Pohren",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "journal",
+    "venue": "IEEE Internet of Things Journal",
+    "year": "2026",
+    "language": "en",
+    "summary": "Compares energy consumption of CoAP, HTTP, and MQTT in resource-constrained IoT applications. The work examines protocol selection from the perspective of energy use at the device.",
+    "doi": "10.1109/JIOT.2026.3690887",
+    "tags": [
+      "IoT",
+      "CoAP",
+      "MQTT",
+      "Energy efficiency"
+    ]
+  },
+  {
+    "id": "blum2026node",
+    "title": "Node Failure Detection on a Hierarchy-Based Energy-Efficient Routing Protocol for LoRa-Mesh",
+    "authors": [
+      "Laís Blum",
+      "Lucas Losekann Rosa",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 IEEE International Black Seas Conference on Communications and Networking (BlackSeaCom)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Addresses detection of node failures in a hierarchical LoRa mesh. The study considers failure detection in the context of routing designed for energy efficiency.",
+    "doi": "10.1109/BlackSeaCom69760.2026.11598298",
+    "pages": "1–6",
+    "tags": [
+      "LoRa mesh",
+      "Failure detection",
+      "Routing"
+    ]
+  },
+  {
+    "id": "retzlaff2026comparative",
+    "title": "Comparative Performance Analysis of Workload on Enterprise GPUs with Consumer Platforms Accelerated by CUDA Graphs",
+    "authors": [
+      "Leandro L Retzlaff",
+      "Calebe C Pereira",
+      "Helena P Veltri",
+      "Murilo Faganello",
+      "William T Klein",
+      "Alexandre S Roque"
+    ],
+    "type": "conference",
+    "venue": "Seminário Integrado de Software e Hardware (SEMISH)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Compares workload performance on enterprise GPUs and consumer platforms using CUDA Graphs. The study examines execution behavior across the two platform classes.",
+    "doi": "10.5753/semish.2026.20788",
+    "pages": "908–913",
+    "tags": [
+      "GPU",
+      "CUDA Graphs",
+      "Performance"
+    ]
+  },
+  {
+    "id": "wegrelius2026experimental",
+    "title": "Experimental Evaluation of Fully Homomorphic Encryption for Privacy-Preserving V2X Communication",
+    "authors": [
+      "Louise Wegrelius",
+      "Theodor Johansson",
+      "Elias Gustafsson",
+      "Ali Alkalla",
+      "Edison Pignaton De Freitas",
+      "Wagner Ourique De Morais",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "2026 IEEE International Mediterranean Conference on Communications and Networking (MeditCom)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Experimentally evaluates fully homomorphic encryption for privacy-preserving V2X. The work examines the processing cost of operating on encrypted data in a vehicular communication setting.",
+    "doi": "10.1109/MeditCom67211.2026.11641007",
+    "pages": "1–6",
+    "tags": [
+      "V2X",
+      "Fully homomorphic encryption",
+      "Privacy"
+    ]
+  },
+  {
+    "id": "da2026sepiv",
+    "title": "SEPIV-IDS: A Structured Evaluation Pipeline for In-Vehicle Intrusion Detection Systems",
+    "authors": [
+      "Lucas Melo da Silva Alves",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 International Conference on Computer, Information and Telecommunication Systems (CITS)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Presents SEPIV-IDS, a structured pipeline for evaluating in-vehicle intrusion detection systems. The framework organizes evaluation tasks so results can be compared across detection approaches.",
+    "doi": "10.1109/CITS70307.2026.11637341",
+    "pages": "1–8"
+  },
+  {
+    "id": "pocker2026simulating",
+    "title": "Simulating Cyber Attacks and Countermeasures in Vehicular Ad-Hoc Networks Using Cyber Operations Research Gym (CybORG)",
+    "authors": [
+      "Fasna Nadeera Irumpidamkandiyil Pocker",
+      "Farsana Ansari",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 International Conference on Computer, Information and Telecommunication Systems (CITS)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Uses CybORG to simulate cybersecurity scenarios and assess countermeasures in vehicular ad hoc networks. The study uses a simulation environment to compare defensive behavior under controlled conditions.",
+    "doi": "10.1109/CITS70307.2026.11637202",
+    "pages": "1–6",
+    "resources": [
+      {
+        "kind": "Software used",
+        "label": "CybORG simulation framework",
+        "url": "https://github.com/cage-challenge/CybORG",
+        "description": "Upstream simulator named in the paper."
+      }
+    ]
+  },
+  {
+    "id": "bonelli2026hybrid",
+    "title": "A Hybrid Blockchain-Based Zero-Trust Architecture for Secure and Scalable IoT Systems",
+    "authors": [
+      "Florian Bonelli",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 International Conference on Computer, Information and Telecommunication Systems (CITS)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Presents a hybrid blockchain architecture that applies zero-trust principles to IoT systems. The study considers security alongside scalability as the system grows.",
+    "doi": "10.1109/CITS70307.2026.11637157",
+    "pages": "1–7"
+  },
+  {
+    "id": "haider2026lightweight",
+    "title": "Lightweight IoT Node Offloading Framework for Real-Time Edge Analytics",
+    "authors": [
+      "Faizan Haider",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 13th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Proposes a lightweight framework for offloading analytics from IoT nodes to the edge. The work focuses on real-time use cases where constrained devices must decide where processing occurs.",
+    "doi": "10.1109/FiCloud70576.2026.00038",
+    "pages": "230–235"
+  },
+  {
+    "id": "fayyad2026mitigating",
+    "title": "Mitigating Sybil Attacks in V2X Communication Through Cryptographic Trust Anchors",
+    "authors": [
+      "Maher Fayyad",
+      "Abdullah Awad",
+      "Edison Pignaton De Freitas",
+      "Wagner Ourique De Morais",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "2026 13th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Evaluates cryptographic trust anchors as a defense against Sybil identities in V2X communication. The work links trust establishment with the handling of messages from purported participants.",
+    "doi": "10.1109/FiCloud70576.2026.00019",
+    "pages": "81–87"
+  },
+  {
+    "id": "brittain2026benchmarking",
+    "title": "Benchmarking Plant Disease Detection Models on Degraded Image Quality Running on the Edge Devices",
+    "authors": [
+      "Théo Brittain",
+      "Nathan Blanpain",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 13th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Benchmarks plant disease detection models on edge devices using degraded images. The study examines detection behavior when input quality and edge computing resources are constrained.",
+    "doi": "10.1109/FiCloud70576.2026.00047",
+    "pages": "294–300"
+  },
+  {
+    "id": "dalmas2026evaluation",
+    "title": "Evaluation of File Systems for Energy-Aware and Real-Time Constrained Embedded Systems",
+    "authors": [
+      "Samuel Henrique Dalmas",
+      "Alexandre Dos Santos Roque",
+      "Daniel H Pohren",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 13th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Evaluates FatFS, LittleFS, and SPIFFS for energy-aware embedded systems with timing constraints. The comparison considers how file-system choice affects storage performance and energy use.",
+    "doi": "10.1109/FiCloud70576.2026.00080",
+    "pages": "512–518"
+  },
+  {
+    "id": "bisher2026lightweight",
+    "title": "A Lightweight Intrusion Detection System for Constrained IoT Devices",
+    "authors": [
+      "Sofyan Bisher",
+      "Anas Fawaza",
+      "Tarek Mawed",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 13th International Conference on Future Internet of Things and Cloud (FiCloud)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Investigates lightweight intrusion detection for resource-constrained IoT devices. The study considers how detection can be carried out under the computing limits of the target platform.",
+    "doi": "10.1109/FiCloud70576.2026.00012",
+    "pages": "27–34"
+  },
+  {
+    "id": "dos2026toward",
+    "title": "Toward V2X-Enabled Vehicle Diagnostics: A Comprehensive Review Covering Challenges and Research Directions",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Daniel Henrique Pohren",
+      "Hazem Ismail Ali",
+      "Mahdi Fazeli",
+      "Wagner Ourique de Morais",
+      "Alexey Vinel",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "journal",
+    "venue": "IEEE Engineering Management Review",
+    "year": "2026",
+    "language": "en",
+    "summary": "This review examines how vehicle-to-everything communication could extend diagnostics beyond on-board systems by letting vehicles and infrastructure exchange diagnostic information. It discusses integration with existing diagnostics, interoperability and standardization, and the technical challenges of deploying cooperative diagnostics.",
+    "doi": "10.1109/EMR.2026.3732614"
+  },
+  {
+    "id": "sayeed2026probabilistic",
+    "title": "Probabilistic Multimodal Digital Twins for Healthcare Monitoring",
+    "authors": [
+      "Sumiya Sayeed",
+      "Sanaz Bavafa",
+      "Alexandre dos S Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 11th International Conference on Smart and Sustainable Technologies (SpliTech)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Describes a probabilistic multimodal digital-twin approach for healthcare monitoring. The approach represents uncertainty while combining different types of monitoring data.",
+    "pages": "1–7",
+    "tags": [
+      "Digital twins",
+      "Healthcare",
+      "Multimodal AI"
+    ]
+  },
+  {
+    "id": "leite2026edge",
+    "title": "Edge Intelligence Supporting Logistics Operation",
+    "authors": [
+      "Caio Leite",
+      "Muhammad Junaid",
+      "Alexandre Dos Santos Roque",
+      "Edison Pignaton De Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 11th International Conference on Smart and Sustainable Technologies (SpliTech)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Examines edge intelligence for logistics operations. The study considers how computing near data sources can support processing within a logistics workflow.",
+    "pages": "1–6",
+    "tags": [
+      "Edge intelligence",
+      "Logistics",
+      "AI"
+    ]
+  },
+  {
+    "id": "bleckert2026ai",
+    "title": "AI-Based Object Detection Efficiency in Edge Devices",
+    "authors": [
+      "Daniel Bleckert",
+      "Erik Knutsson",
+      "Jesper Johansson",
+      "Alexandre dos S Roque",
+      "Edison P de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 11th International Conference on Smart and Sustainable Technologies (SpliTech)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Evaluates the efficiency of AI-based object detection on edge devices. The comparison focuses on deploying visual inference under limited device resources.",
+    "url": "https://ieeexplore.ieee.org/document/11685450",
+    "pages": "1–6",
+    "tags": [
+      "Edge AI",
+      "Object detection",
+      "Energy efficiency"
+    ]
+  },
+  {
+    "id": "panahi2026micro",
+    "title": "A Micro-Benchmark of ECDSA Curves and Ed25519 for Low-Latency V2X Message Authentication",
+    "authors": [
+      "Mahdi Panahi",
+      "Bashar Ali",
+      "Obada Khalaf",
+      "Seid Hackovic",
+      "Merhawi Tekleab",
+      "Edison Pignaton de Freitas",
+      "Wagner Ourique de Morais",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "2026 IEEE 31st International Conference on Emerging Technologies and Factory Automation (ETFA)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Benchmarks ECDSA curves and Ed25519 for low-latency V2X authentication. It compares cryptographic operations relevant to message signing and verification.",
+    "url": "https://ieeexplore.ieee.org/document/11724804",
+    "pages": "1–8"
+  },
+  {
+    "id": "mudiyanselage2026sumo",
+    "title": "SUMO-Based Evaluation of Edge-AI for Intelligent Traffic Control and Emergency Vehicle Preemption",
+    "authors": [
+      "Ashen Kavindra Senanayake Mudiyanselage",
+      "Richa Mishra",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "2026 30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Uses SUMO to evaluate edge AI for intelligent traffic control and emergency vehicle preemption. The simulation examines how computation placement relates to traffic control and priority for emergency vehicles.",
+    "pages": "1–8",
+    "resources": [
+      {
+        "kind": "Software used",
+        "label": "Eclipse SUMO",
+        "url": "https://eclipse.dev/sumo/",
+        "description": "Upstream traffic simulator named in the paper."
+      }
+    ],
+    "url": "https://dblp.org/rec/conf/dsrt/MudiyanselageMRF26"
+  },
+  {
+    "id": "mashhadawi2026performance",
+    "title": "Performance Assessment of Security Credential Management Systems in Real-Time V2X Networks",
+    "authors": [
+      "Ahmad Mashhadawi",
+      "Xhevat Januzi",
+      "Gentrit Ibishi",
+      "Edison Pignaton De Freitas",
+      "Wagner Ourique De Morais",
+      "Alexandre Dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "2026 30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT)",
+    "year": "2026",
+    "language": "en",
+    "summary": "Assesses the performance of security credential management in real-time V2X. The study examines the processing implications of credential status checking for vehicular communication.",
+    "url": "https://dblp.org/rec/conf/dsrt/MashhadawiJIFMR26",
+    "pages": "1–5"
+  }
+]
