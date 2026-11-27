@@ -11,9 +11,13 @@ A professional academic website showcasing research, publications, and achieveme
 
 
 \- Responsive Design
+
 \- Modern UI
+
 \- Performance Optimized
+
 \- Accessibility
+
 \- SEO Friendly
 
 
