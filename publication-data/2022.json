@@ -36,6 +36,7 @@
     "language": "en",
     "summary": "Integrates Alexa and NodeMCU to control devices that lack native smart-home connectivity. The chapter describes the control algorithm that bridges voice commands and device actuation.",
     "pages": "22",
-    "volume": "3"
+    "volume": "3",
+    "doi": "10.22533/at.ed.8042225073"
   }
 ]

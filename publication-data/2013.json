@@ -16,7 +16,8 @@
     "url": "https://anais.eati.info/eati/article/view/392/409",
     "pages": "53–53",
     "volume": "3",
-    "issue": "1"
+    "issue": "1",
+    "pdf": "https://anais.eati.info/eati/article/download/392/409"
   },
   {
     "id": "de2013proposta",
@@ -46,7 +47,8 @@
     "venue": "XVIII Conferência Internacional sobre Informática na Educação--TISE",
     "year": "2013",
     "language": "pt",
-    "summary": "Discusses how game-based learning can be incorporated into Moodle. The work examines the contribution of game elements to a virtual learning environment."
+    "summary": "Discusses how game-based learning can be incorporated into Moodle. The work examines the contribution of game elements to a virtual learning environment.",
+    "pdf": "https://www.tise.cl/volumen9/TISE2013/677-680.pdf"
   },
   {
     "id": "santosconversor",
@@ -81,6 +83,7 @@
     "summary": "Introduces AD3W, an educational simulator for examining instruction-level data dependencies. It gives learners a way to inspect how dependencies arise across instructions.",
     "pages": "41–44",
     "volume": "2",
-    "issue": "1"
+    "issue": "1",
+    "url": "https://livrozilla.com/doc/1095326/ad3w--um-simulador-educacional-para-an%C3%A1lise-de"
   }
 ]

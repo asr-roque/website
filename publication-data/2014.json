@@ -13,7 +13,8 @@
     "summary": "Studies EEG signals for assistive environmental control. It examines the use of brainwave analysis as an input to interaction with surrounding devices.",
     "pages": "385–385",
     "volume": "4",
-    "issue": "1"
+    "issue": "1",
+    "pdf": "https://anais.eati.info/eati/article/download/383/399/395"
   },
   {
     "id": "de2014tecnica",
@@ -28,6 +29,8 @@
     "language": "pt",
     "summary": "Applies an embedded control technique to remote vital-sign monitoring. The work focuses on the role of embedded processing and control in the monitoring arrangement.",
     "doi": "10.14210/cotb.v0n0.pp.388-390",
-    "pages": "388–390"
+    "pages": "388–390",
+    "url": "https://periodicos.univali.br/index.php/acotb/article/view/5353",
+    "pdf": "https://periodicos.univali.br/index.php/acotb/article/download/5353/2809"
   }
 ]

@@ -10,7 +10,8 @@
     "venue": "",
     "year": "2010",
     "language": "pt",
-    "summary": "Identifies control-system characteristics for a flexible design methodology for programmable automatic equipment. The scope covers control choices that arise when configuring equipment for different tasks."
+    "summary": "Identifies control-system characteristics for a flexible design methodology for programmable automatic equipment. The scope covers control choices that arise when configuring equipment for different tasks.",
+    "pdf": "https://www.researchgate.net/profile/Alexandre-Roque-2/publication/285406607_SISTEMAS_DE_CONTROLE_PARA_EQUIPAMENTOS_AUTOMATICOS_PROGRAMAVEIS_CARACTERISTICAS_FUNDAMENTAIS_PARA_COMPOR_UMA_METODOLOGIA_DE_CONTROLE_FLEXIVEL_ROBOCONTROL%27_2010/links/586a425608aebf17d3a3b0dd/SISTEMAS-DE-CONTROLE-PARA-EQUIPAMENTOS-AUTOMATICOS-PROGRAMAVEIS-CARACTERISTICAS-FUNDAMENTAIS-PARA-COMPOR-UMA-METODOLOGIA-DE-CONTROLE-FLEXIVEL-ROBOCONTROL-2010.pdf"
   },
   {
     "id": "dos2010proposiccao",
@@ -39,6 +40,8 @@
     "venue": "",
     "year": "2010",
     "language": "pt",
-    "summary": "Describes a control methodology for programmable automatic equipment driven by stepper motors. The work focuses on the design of control for equipment with discrete motor motion."
+    "summary": "Describes a control methodology for programmable automatic equipment driven by stepper motors. The work focuses on the design of control for equipment with discrete motor motion.",
+    "url": "https://repositorio.ufsm.br/handle/1/8155",
+    "pdf": "https://repositorio.ufsm.br/bitstream/handle/1/8155/ROQUE,%20ALEXANDRE%20DOS%20SANTOS.pdf?isAllowed=y&sequence=1"
   }
 ]

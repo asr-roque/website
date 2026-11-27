@@ -319,7 +319,8 @@
       "Digital twins",
       "Healthcare",
       "Multimodal AI"
-    ]
+    ],
+    "url": "https://eurekamag.com/research/111/285/111285720.php"
   },
   {
     "id": "leite2026edge",
@@ -340,7 +341,8 @@
       "Edge intelligence",
       "Logistics",
       "AI"
-    ]
+    ],
+    "url": "https://eurekamag.com/research/111/286/111286923.php"
   },
   {
     "id": "bleckert2026ai",
@@ -363,7 +365,8 @@
       "Edge AI",
       "Object detection",
       "Energy efficiency"
-    ]
+    ],
+    "doi": "10.23919/SpliTech70133.2026.11685450"
   },
   {
     "id": "panahi2026micro",
@@ -384,7 +387,8 @@
     "language": "en",
     "summary": "Benchmarks ECDSA curves and Ed25519 for low-latency V2X authentication. It compares cryptographic operations relevant to message signing and verification.",
     "url": "https://ieeexplore.ieee.org/document/11724804",
-    "pages": "1–8"
+    "pages": "1–8",
+    "doi": "10.1109/ETFA68377.2026.11724804"
   },
   {
     "id": "mudiyanselage2026sumo",
@@ -403,13 +407,20 @@
     "pages": "1–8",
     "resources": [
       {
+        "kind": "Code",
+        "label": "Edge-AI traffic control repository on GitHub",
+        "url": "https://github.com/ShaneFuzz/edge-ai-traffic-control",
+        "description": "Project repository associated with the SUMO evaluation."
+      },
+      {
         "kind": "Software used",
         "label": "Eclipse SUMO",
         "url": "https://eclipse.dev/sumo/",
         "description": "Upstream traffic simulator named in the paper."
       }
     ],
-    "url": "https://dblp.org/rec/conf/dsrt/MudiyanselageMRF26"
+    "url": "https://ieeexplore.ieee.org/abstract/document/11726830",
+    "doi": "10.1109/DS-RT71368.2026.11726830"
   },
   {
     "id": "mashhadawi2026performance",
@@ -427,7 +438,8 @@
     "year": "2026",
     "language": "en",
     "summary": "Assesses the performance of security credential management in real-time V2X. The study examines the processing implications of credential status checking for vehicular communication.",
-    "url": "https://dblp.org/rec/conf/dsrt/MashhadawiJIFMR26",
-    "pages": "1–5"
+    "url": "https://ieeexplore.ieee.org/abstract/document/11726838",
+    "pages": "1–5",
+    "doi": "10.1109/DS-RT71368.2026.11726838"
   }
 ]
