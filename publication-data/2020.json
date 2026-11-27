@@ -34,7 +34,9 @@
     "venue": "",
     "year": "2020",
     "language": "pt",
-    "summary": "Describes a methodology for testing and analyzing performance degradation in in-vehicle communication protocols. It frames degraded performance as a condition to be measured during network evaluation."
+    "summary": "Describes a methodology for testing and analyzing performance degradation in in-vehicle communication protocols. It frames degraded performance as a condition to be measured during network evaluation.",
+    "url": "https://lume.ufrgs.br/handle/10183/216429",
+    "pdf": "https://lume.ufrgs.br/bitstream/handle/10183/216429/001120182.pdf?sequence=1&isAllowed=y"
   },
   {
     "id": "roque2020performance",

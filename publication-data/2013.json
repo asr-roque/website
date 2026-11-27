@@ -33,7 +33,8 @@
     "summary": "Proposes an embedded control technique for remote monitoring of vital signs. It addresses the control role of the embedded device within the monitoring system.",
     "pages": "317–317",
     "volume": "3",
-    "issue": "1"
+    "issue": "1",
+    "url": "https://anais.eati.info/index.php/eati/article/view/434"
   },
   {
     "id": "roque2013gamelearning",
@@ -84,6 +85,8 @@
     "pages": "41–44",
     "volume": "2",
     "issue": "1",
-    "url": "https://livrozilla.com/doc/1095326/ad3w--um-simulador-educacional-para-an%C3%A1lise-de"
+    "url": "https://journals-sol.sbc.org.br/index.php/ijcae/article/view/4952",
+    "doi": "10.5753/ijcae.2013.4952",
+    "pdf": "https://journals-sol.sbc.org.br/index.php/ijcae/article/view/4952/2937"
   }
 ]
