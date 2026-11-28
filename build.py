@@ -34,9 +34,19 @@ def link(url, label, css=""):
     return f'<a{classes} href="{escape(url)}">{escape(label)}</a>'
 
 
-def url_is_public(value):
+def url_is_public(value, *, allow_http=False):
     parsed = urlsplit(value)
-    return parsed.scheme == "https" and bool(parsed.netloc)
+    allowed_schemes = {"http", "https"} if allow_http else {"https"}
+    return parsed.scheme in allowed_schemes and bool(parsed.netloc)
+
+
+def publication_url_is_public(record_id, url):
+    senid_http_links = {
+        "http://senid.upf.br/2016/images/pdf/151429.pdf",
+        "http://senid.upf.br/2016/index.php/anais-do-evento/artigos-completos",
+    }
+    allow_http = record_id == "santosconversor" and url in senid_http_links
+    return url_is_public(url, allow_http=allow_http)
 
 
 def read_records():
@@ -52,7 +62,7 @@ def read_records():
                 raise ValueError(f"Missing required metadata for {record_id}")
             for url in [record.get("url"), record.get("pdf"),
                         *(item["url"] for item in record.get("resources", []))]:
-                if url and not url_is_public(url):
+                if url and not publication_url_is_public(record_id, url):
                     raise ValueError(f"Invalid publication URL for {record_id}: {url}")
             records.append(record)
     duplicates = [key for key, count in Counter(r["id"] for r in records).items() if count > 1]
@@ -61,7 +71,7 @@ def read_records():
     import_records(records, ROOT / "bibtex")
     for record in records:
         urls = [record.get("url"), record.get("pdf"), *(item["url"] for item in record.get("resources", []))]
-        if any(url and not url_is_public(url) for url in urls):
+        if any(url and not publication_url_is_public(record["id"], url) for url in urls):
             raise ValueError(f'Invalid public URL in {record["id"]}')
     records.sort(key=lambda record: record.get("year") or "", reverse=True)
     return records
