@@ -52,23 +52,6 @@
     "pdf": "https://www.tise.cl/volumen9/TISE2013/677-680.pdf"
   },
   {
-    "id": "santosconversor",
-    "title": "Conversor Braile: Um Aporte ao Processo de Alfabetização de Pessoas com Deficiência Visual",
-    "authors": [
-      "Cristina Paludo Santos",
-      "Alexandre dos Santos Roque",
-      "Cristiane Ellwanger",
-      "Gustavo Teixeira",
-      "Emanuel Zago"
-    ],
-    "type": "conference",
-    "venue": "Seminário Nacional de Inclusão Digital (SENID), Universidade de Passo Fundo (UPF)",
-    "year": "2013",
-    "language": "pt",
-    "summary": "Describes a Braille converter in the context of literacy for people with visual impairments. The work presents tactile reading as the interaction modality for the assistive device.",
-    "pdf": "https://senid.upf.br/2016/images/pdf/151429.pdf"
-  },
-  {
     "id": "roque2013ad3w",
     "title": "AD3W: Um simulador educacional para análise de dependências de dados em nível de instrução",
     "authors": [

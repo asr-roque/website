@@ -107,5 +107,23 @@
       "EFT injection",
       "Fault analysis"
     ]
+  },
+  {
+    "id": "santosconversor",
+    "title": "Conversor Braile: Um Aporte ao Processo de Alfabetização de Pessoas com Deficiência Visual",
+    "authors": [
+      "Cristina Paludo Santos",
+      "Alexandre dos Santos Roque",
+      "Cristiane Ellwanger",
+      "Gustavo Teixeira",
+      "Emanuel Zago"
+    ],
+    "type": "conference",
+    "venue": "4º Seminário Nacional de Inclusão Digital (SENID), Universidade de Passo Fundo (UPF)",
+    "year": "2016",
+    "language": "pt",
+    "summary": "Describes a Braille converter in the context of literacy for people with visual impairments. The work presents tactile reading as the interaction modality for the assistive device.",
+    "pdf": "https://senid.upf.br/2016/images/pdf/151429.pdf",
+    "url": "https://senid.upf.br/2016/index.php/anais-do-evento/artigos-completos"
   }
 ]
