@@ -300,28 +300,28 @@ a:hover {
 .muted {
   background: var(--pale);
 }
-.two-column,
+.experience-grid,
 .cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
 }
-.two-column > div,
+.experience-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.experience-grid > div,
 .cards article {
   padding: 1.7rem;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: white;
 }
-.two-column h3,
+.experience-grid h3,
 .cards h3 {
   margin-top: 0;
 }
-.two-column small {
+.experience-grid small {
   color: var(--muted);
-}
-.cards {
-  grid-template-columns: repeat(3, 1fr);
 }
 footer {
   padding: 2rem 0;
@@ -359,7 +359,7 @@ footer a:hover {
     border-radius: 18px;
   }
   .section-heading,
-  .two-column,
+  .experience-grid,
   .cards {
     grid-template-columns: 1fr;
     gap: 1rem;
