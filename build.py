@@ -139,6 +139,8 @@ def publication_links(record):
     links = []
     if record.get("doi"):
         links.append(link(f'https://doi.org/{record["doi"]}', "Publisher record (DOI)", "primary"))
+    elif record.get("doi_pending"):
+        links.append('<span>DOI number soon</span>')
     if record.get("url"):
         links.append(link(record["url"], "Bibliographic record"))
     if record.get("pdf"):
@@ -147,7 +149,8 @@ def publication_links(record):
 
 
 def formatted_reference(record):
-    details = [record.get("venue", ""), record.get("year", "")]
+    date = " ".join(filter(None, (record.get("conference_date"), record.get("year"))))
+    details = [record.get("venue", ""), date]
     volume = record.get("volume")
     issue = record.get("issue")
     if volume:
@@ -189,6 +192,8 @@ def article_page(record, canonical):
         cite += f" {escape(citation)}."
     if record.get("doi"):
         cite += f' DOI {link("https://doi.org/" + record["doi"], record["doi"])}.'
+    elif record.get("doi_pending"):
+        cite += " DOI number soon."
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -243,6 +248,8 @@ def publication_catalog(records):
             title = escape(record["title"])
             authors = escape(", ".join(record["authors"]).replace(", et al.", " et al."))
             desc = f'{authors}. <em>{escape(venue)}</em>'
+            if record.get("doi_pending") and not record.get("doi"):
+                desc += ' · <span>DOI number soon</span>'
             language = escape(record.get("language", "en"))
             parts.extend([
                 f'<li class="publication" data-type="{category}" data-year="{year}"><article>',
