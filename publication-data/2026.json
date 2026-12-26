@@ -443,5 +443,216 @@
     "url": "https://ieeexplore.ieee.org/abstract/document/11726838",
     "pages": "1–5",
     "doi": "10.1109/DS-RT71368.2026.11726838"
+  },
+  {
+    "id": "wennberg2026timing",
+    "title": "Analysis of Timing Side-Channel Vulnerabilities in Embedded V2X Cryptographic Implementations",
+    "authors": [
+      "L. Wennberg",
+      "H. O. Falkvall",
+      "E. Jovancic-Persson",
+      "J. Hellkvist",
+      "A. Bosic",
+      "W. O. de Morais",
+      "Edison Pignaton de Freitas",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "IEEE International Conference on Intelligent Computing, Communication, Networking and Services (ICCNS), Bucharest, Romania",
+    "year": "2026",
+    "language": "en",
+    "summary": "Examines timing side-channel vulnerabilities in embedded cryptographic implementations for V2X.",
+    "conference_date": "September",
+    "doi_pending": true,
+    "tags": [
+      "V2X",
+      "Embedded systems",
+      "Cryptography"
+    ]
+  },
+  {
+    "id": "dewachter2026platoon",
+    "title": "A Technical Analysis of Cryptographic Protocols for Secure Platoon Management in V2X",
+    "authors": [
+      "B. De Wachter",
+      "N. Henriksson",
+      "G. Nordström",
+      "H. Börjesson",
+      "J. Andersson",
+      "W. O. de Morais",
+      "Edison Pignaton de Freitas",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "IEEE International Conference on Intelligent Computing, Communication, Networking and Services (ICCNS), Bucharest, Romania",
+    "year": "2026",
+    "language": "en",
+    "summary": "Analyzes cryptographic protocols for secure management of vehicle platoons in V2X systems.",
+    "conference_date": "September",
+    "doi_pending": true,
+    "tags": [
+      "V2X",
+      "Vehicle platooning",
+      "Cryptography"
+    ]
+  },
+  {
+    "id": "schmidt2026pedestrian",
+    "title": "Generating Synthetic Pedestrian Mobility for Vehicle-Pedestrian Interaction Analysis in SUMO",
+    "authors": [
+      "N. Schmidt",
+      "Alexandre dos Santos Roque",
+      "M. Bied",
+      "Edison Pignaton de Freitas",
+      "Alexey Vinel"
+    ],
+    "type": "conference",
+    "venue": "IEEE 28th International Conference on Intelligent Transportation Systems (ITSC), Naples, Italy",
+    "year": "2026",
+    "language": "en",
+    "summary": "Generates synthetic pedestrian mobility for analyzing vehicle–pedestrian interactions in SUMO.",
+    "conference_date": "September",
+    "doi_pending": true,
+    "tags": [
+      "SUMO",
+      "Pedestrian mobility",
+      "Traffic simulation"
+    ]
+  },
+  {
+    "id": "fruchtenicht2026uwb",
+    "title": "UWB-Based Dynamic Safe Zones for Human-Robot Interaction in Industrial Environments: An Interoperability Study",
+    "authors": [
+      "D. A. Fruchtenicht",
+      "V. C. Ceriotti",
+      "Alexandre dos Santos Roque",
+      "D. H. Pohren",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 23rd IFAC World Congress, Busan, Republic of Korea",
+    "year": "2026",
+    "language": "en",
+    "summary": "Studies interoperability for ultra-wideband-based dynamic safe zones in industrial human–robot interaction.",
+    "conference_date": "August 23–28",
+    "doi_pending": true,
+    "tags": [
+      "UWB",
+      "Human–robot interaction",
+      "Industrial safety"
+    ]
+  },
+  {
+    "id": "fernandes2026quadruped",
+    "title": "Digital Twin-Enhanced Quadruped Robot Locomotion Control: From Geometric Inverse Kinematics to Physical Prototyping",
+    "authors": [
+      "Bruno Kuhn Fernandes",
+      "Edison Pignaton de Freitas",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 23rd IFAC World Congress, Busan, Republic of Korea",
+    "year": "2026",
+    "language": "en",
+    "summary": "Applies a digital twin to quadruped robot locomotion control, from geometric inverse kinematics through physical prototyping.",
+    "conference_date": "August 23–28",
+    "doi_pending": true,
+    "tags": [
+      "Digital twins",
+      "Quadruped robotics",
+      "Locomotion control"
+    ]
+  },
+  {
+    "id": "roque2026v2xsurvey",
+    "title": "A Survey on V2X Applications Supporting Intelligent Diagnostics and Services Integration",
+    "authors": [
+      "Alexandre dos Santos Roque",
+      "Alexey Vinel",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "Proceedings of the 23rd IFAC World Congress, Busan, Republic of Korea",
+    "year": "2026",
+    "language": "en",
+    "summary": "Surveys V2X applications that support intelligent vehicle diagnostics and the integration of related services.",
+    "conference_date": "August 23–28",
+    "doi_pending": true,
+    "tags": [
+      "V2X",
+      "Vehicle diagnostics",
+      "Services integration"
+    ]
+  },
+  {
+    "id": "simon2026sepsis",
+    "title": "A Multi-Sensor IoT Wearable with Machine Learning for Early Sepsis Detection",
+    "authors": [
+      "G. O. Simon",
+      "R. K. Kudupudi",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "IEEE International Conference on E-health Networking, Application & Services (Healthcom), New York, USA",
+    "year": "2026",
+    "language": "en",
+    "summary": "Describes a multi-sensor IoT wearable using machine learning for early sepsis detection.",
+    "conference_date": "October",
+    "doi_pending": true,
+    "pages": "1–6",
+    "tags": [
+      "Wearable IoT",
+      "Machine learning",
+      "Sepsis detection"
+    ]
+  },
+  {
+    "id": "anand2026seizure",
+    "title": "Context Based Personalized Seizure Detection for Wearable IoT Devices Using Lightweight ML Models",
+    "authors": [
+      "S. Anand",
+      "Alexandre dos Santos Roque",
+      "Edison Pignaton de Freitas"
+    ],
+    "type": "conference",
+    "venue": "IEEE International Conference on E-health Networking, Application & Services (Healthcom), New York, USA",
+    "year": "2026",
+    "language": "en",
+    "summary": "Examines lightweight machine learning models for context-based personalized seizure detection on wearable IoT devices.",
+    "conference_date": "October",
+    "doi_pending": true,
+    "pages": "1–6",
+    "tags": [
+      "Wearable IoT",
+      "Machine learning",
+      "Seizure detection"
+    ]
+  },
+  {
+    "id": "svahn2026secureupdate",
+    "title": "Secure Software Update Mechanisms for V2X Modules: A Cryptographic Perspective",
+    "authors": [
+      "A. Svahn",
+      "E. H. Andreasson",
+      "N. Nilsson",
+      "W. Persson",
+      "V. Jange",
+      "Edison Pignaton de Freitas",
+      "W. O. de Morais",
+      "Alexandre dos Santos Roque"
+    ],
+    "type": "conference",
+    "venue": "IEEE Military Communications Conference (MILCOM), North Bethesda, MD, USA",
+    "year": "2026",
+    "language": "en",
+    "summary": "Examines secure software update mechanisms for V2X modules from a cryptographic perspective.",
+    "doi": "10.1109/MILCOM67113.2026.11820330",
+    "pages": "1–6",
+    "tags": [
+      "V2X",
+      "Secure software updates",
+      "Cryptography"
+    ]
   }
 ]
